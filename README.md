@@ -2,6 +2,8 @@
 
 SPUT steht für **Statistical Package for User Testing**. Die App analysiert XLSX-Umfrageexporte von UserTesting lokal im Browser. Sie unterstützt aktuelle Exporte mit einem Datenblatt und ältere Exporte mit mehreren Länderblättern.
 
+Aktuelle Version: **1.2.0**. Neu sind kombinierbare Ranking-Filter mit Live-Vorschau und Prozentanteilen im interaktiven Dashboard.
+
 ## Installation und Start
 
 Du brauchst [Node.js 22 oder 24](https://nodejs.org/en/download) und einen aktuellen Desktop-Browser. Die Oberfläche ist für Fenster ab etwa 1100 Pixel Breite ausgelegt. Lade den [Quellcode als ZIP](https://github.com/JKFirst3/SPUT/archive/refs/heads/main.zip) herunter und entpacke ihn. Alternativ kannst du das Repository klonen.
@@ -33,6 +35,7 @@ Für eigene Studien benötigst du den originalen XLSX-Umfrageexport mit seinen d
 
 ## Funktionen
 
+- Interaktives Dashboard mit kombinierbaren Ranking-Filtern, Live-Vorschau und Prozentanteilen der Gesamtmenge.
 - Dashboard mit klickbaren Filtern, Zielgruppen-Explorer und Regionskarte, wenn geografische Angaben vorliegen.
 - Datenexplorer mit Fallsuche, auswählbaren Spalten und Bereichsfiltern.
 - Geführte Analyse und Expertenmodus für deskriptive Statistik, Kreuztabellen, Korrelationen, Gruppenvergleiche und Freitext-Themen.
